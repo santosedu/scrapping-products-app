@@ -1,0 +1,10 @@
+/.agent
+/.agents
+/.playwright-mcp
+/.pytest_cache
+/.ruff_cache
+/.rules
+/commands
+/tasks
+/template
+/venv
